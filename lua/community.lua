@@ -4,10 +4,7 @@
 
 ---@type LazySpec
 return {
-	{
-		"AstroNvim/astrocommunity",
-		dir = "/Users/meni/Code/personal/astrocommunity",
-	},
+	{ "AstroNvim/astrocommunity" },
 	{ import = "astrocommunity.pack.lua" },
 	{ import = "astrocommunity.pack.python.base" },
 	{ import = "astrocommunity.pack.python.basedpyright" },
