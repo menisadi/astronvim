@@ -4,7 +4,10 @@
 
 ---@type LazySpec
 return {
-	"AstroNvim/astrocommunity",
+	{
+		"AstroNvim/astrocommunity",
+		dir = "/Users/meni/Code/personal/astrocommunity",
+	},
 	{ import = "astrocommunity.pack.lua" },
 	{ import = "astrocommunity.pack.python.base" },
 	{ import = "astrocommunity.pack.python.basedpyright" },
@@ -23,7 +26,8 @@ return {
 	{ import = "astrocommunity.motion.flash-nvim" },
 	{ import = "astrocommunity.workflow.hardtime-nvim" },
 	{ import = "astrocommunity.completion.copilot-lua-cmp" },
-	{ import = "astrocommunity.ai.codecompanion-nvim" },
+	-- { import = "astrocommunity.ai.codecompanion-nvim" },
+	{ import = "astrocommunity.ai.claudecode-nvim" },
 	{ import = "astrocommunity.markdown-and-latex.render-markdown-nvim" },
 	-- { import = "astrocommunity.git.octo-nvim" },
 	-- { import = "astrocommunity.scrolling.mini-animate" },
